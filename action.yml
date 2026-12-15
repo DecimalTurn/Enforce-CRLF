@@ -82,7 +82,7 @@ runs:
     shell: bash
   - name: Push content
     if: ${{ inputs.do-push == 'true' && inputs.fail-on-lf != 'true' }}
-    uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
+    uses: stefanzweifel/git-auto-commit-action@4dc6a2eaa28d93d9006234eba20f1ae71db6dced # v7.3.0
     with:
       # Optional. Commit message for the created commit.
       # Defaults to "Apply automatic changes"
